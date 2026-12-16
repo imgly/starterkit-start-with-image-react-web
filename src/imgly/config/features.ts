@@ -46,7 +46,7 @@ export function setupFeatures(cesdk: CreativeEditorSDK): void {
       enabled: true,
       options: {
         video: { enabled: false },
-        // Color mode of each color picker: 'RGB', 'CMYK', or 'Any' for both
+        // Color mode of each color picker: 'RGB', 'CMYK', 'Gray', or 'Any' for each of them
         color: { options: { picker: { colorMode: 'Any' } } }
       }
     },
@@ -115,7 +115,8 @@ export function setupFeatures(cesdk: CreativeEditorSDK): void {
       enabled: true,
       options: {
         color: { options: { picker: { colorMode: 'Any' } } },
-        background: { options: { picker: { colorMode: 'Any' } } }
+        background: { options: { picker: { colorMode: 'Any' } } },
+        highlight: { options: { picker: { colorMode: 'Any' } } }
       }
     }
     // 'ly.img.timing': { enabled: true },
@@ -126,6 +127,7 @@ export function setupFeatures(cesdk: CreativeEditorSDK): void {
     // 'ly.img.vectorEdit': { enabled: true },
     // 'ly.img.video.caption': { enabled: true },
     // 'ly.img.video.timeline': { enabled: true },
+    // 'ly.img.video.voiceover': { enabled: true },
     // 'ly.img.volume': { enabled: true },
   });
 }
